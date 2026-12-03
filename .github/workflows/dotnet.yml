@@ -8,8 +8,6 @@ on:
     paths:
       - 'CSharp Utils/**'
   pull_request:
-    paths:
-      - 'CSharp Utils/**'
   schedule:
     - cron: '0 0 * * SUN'
 
