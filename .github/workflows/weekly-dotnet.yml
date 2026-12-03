@@ -1,0 +1,14 @@
+name: Weekly .NET validation
+
+on:
+  schedule:
+    - cron: '0 0 * * SUN'
+
+permissions:
+  contents: read
+  actions: read
+  checks: write
+
+jobs:
+  dotnet:
+    uses: ./.github/workflows/dotnet.yml
